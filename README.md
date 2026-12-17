@@ -42,67 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Stripe CLI](https://stripe.com)**  
-
-  Official developer CLI for building, testing, and debugging Stripe integrations locally, featuring real-time webhook event forwarding, API request triggering, and live log tailing.
-
-
-
-- **[GitHub CLI (`gh`)](https://github.com)**  
-
-  Official command-line tool bringing pull requests, issues, GitHub Actions runs, releases, and Copilot workflows directly into the terminal.
-
-
-
-- **[Vercel CLI](https://vercel.com)**  
-
-  Command-line workflow tool for running local preview environments, pulling encrypted environment variables, and deploying frontend and serverless apps to Vercel's global edge network.
-
-
-
-- **[AWS CLI](https://amazon.com)**  
-
-  Unified command-line interface for provisioning, scripting, and managing Amazon Web Services across compute, storage, databases, IAM, and serverless infrastructure.
-
-
-
-- **[Netlify CLI](https://netlify.com)**  
-
-  Local development and deployment CLI providing live edge function emulation, environment variable syncing, site previews, and instant production deploys.
-
-
-
-- **[Heroku CLI](https://heroku.com)**  
-
-  Classic PaaS command-line client for creating apps, scaling dynos, streaming real-time application logs, running one-off admin shells, and managing add-ons.
-
-
-
-- **[Supabase CLI](https://supabase.com)**  
-
-  Developer CLI for running the complete local Supabase stack via Docker, managing Postgres database migrations, generating TypeScript types, and deploying Edge Functions.
-
-
-
-- **[Cloudflare Wrangler](https://cloudflare.com)**  
-
-  Official command-line tool for building, testing locally with Miniflare, and deploying Cloudflare Workers, Pages, D1 databases, R2 buckets, and KV namespaces.
-
-
-
-- **[Firebase CLI](https://google.com)**  
-
-  Command-line suite for managing Firebase projects, running local Firestore/Auth/Functions emulators, and deploying web hosting and security rules.
-
-
-
-- **[Twilio CLI](https://twilio.com)**  
-
-  Developer CLI for interacting with Twilio APIs, inspecting debugger logs, forwarding SMS/voice webhooks locally, and deploying Twilio Serverless functions.
-
-
+| Tool | Description | Pricing | Free Tier Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[AWS CLI](https://amazon.com)** | Unified command-line interface for provisioning, scripting, and managing Amazon Web Services across compute, storage, databases, IAM, and serverless infrastructure. | \ base fee; pay-as-you-go (e.g., EC2 \	3.micro\ ~\.0104/hr, S3 ~\.023/GB/mo) | Up to \ in credits + 12-month free tier (750 hrs/mo EC2 \	2.micro\/\	3.micro\, 750 hrs/mo RDS \db.t3.micro\, 5 GB S3) + 30+ Always Free services | ~\.46B TTM revenue (Amazon, 2026) |
+| **[Firebase CLI](https://google.com)** | Command-line suite for managing Firebase projects, running local Firestore/Auth/Functions emulators, and deploying web hosting and security rules. | Blaze Plan: \ base fee; pay-as-you-go above free quotas (e.g., Realtime DB \/GB, Cloud Storage \.026/GB) | Spark Plan (\/mo): 1 GiB Firestore storage, 50K reads/day, 20K writes/day, 50K Auth MAUs, 10 GiB Hosting storage | ~\+ TTM revenue (Alphabet/Google, 2026) |
+| **[Stripe CLI](https://stripe.com)** | Official developer CLI for building, testing, and debugging Stripe integrations locally, featuring real-time webhook event forwarding, API request triggering, and live log tailing. | Standard: 2.9% + \.30 per US card transaction (\/mo base fee) | No free transaction volume; \/mo account & sandbox/test mode access with immediate per-transaction fees in production | ~\–\ valuation (2026) |
+| **[Cloudflare Wrangler](https://cloudflare.com)** | Official command-line tool for building, testing locally with Miniflare, and deploying Cloudflare Workers, Pages, D1 databases, R2 buckets, and KV namespaces. | Workers Paid: Starts at \/mo (includes 10M requests/mo, 30M CPU ms/mo) | Workers Free (\/mo): 100,000 requests/day, 10 ms CPU time/invocation, 128 MB memory, max 100 Workers | ~\–\ market cap / ~\.17B FY25 revenue |
+| **[Twilio CLI](https://twilio.com)** | Developer CLI for interacting with Twilio APIs, inspecting debugger logs, forwarding SMS/voice webhooks locally, and deploying Twilio Serverless functions. | Pay-as-you-go: SMS from \.0083/segment, Voice from \.0085/min inbound (\.15/mo US number), Email API from \.95/mo | 30-day free trial: 100 SMS, 75 voice minutes, 100 WhatsApp messages, 3,000 emails (pre-registered numbers only) | ~\–\ market cap / ~\.07B FY25 revenue |
+| **[Supabase CLI](https://supabase.com)** | Developer CLI for running the complete local Supabase stack via Docker, managing Postgres database migrations, generating TypeScript types, and deploying Edge Functions. | Pro Plan: Starts at \/mo per project (includes \ compute credits) | Free Plan (\/mo): 500 MB DB, 50,000 Auth MAUs, 1 GB file storage, 5 GB egress, max 2 active projects (pauses after 1 week inactivity) | ~\.5B–\ valuation / ~\ ARR (2026) |
+| **[Vercel CLI](https://vercel.com)** | Command-line workflow tool for running local preview environments, pulling encrypted environment variables, and deploying frontend and serverless apps to Vercel's global edge network. | Pro Plan: Starts at \/seat/mo (includes \ monthly usage credit) | Hobby Plan (\/mo, non-commercial only): 100 GB Fast Data Transfer, 1M CDN requests, 1M function invocations, 4 CPU-hours, 200 projects | ~\.3B valuation / ~\ ARR (2026) |
+| **[GitHub CLI (\gh\)](https://github.com)** | Official command-line tool bringing pull requests, issues, GitHub Actions runs, releases, and Copilot workflows directly into the terminal. | Team: \/user/mo; Enterprise: \/user/mo | Free (\/mo): Unlimited public/private repos, 2,000 Actions minutes/mo (private repos), 500 MB Packages storage, 120 Codespaces core-hrs/mo | ~\+ ARR (acquired by Microsoft for \.5B) |
+| **[Netlify CLI](https://netlify.com)** | Local development and deployment CLI providing live edge function emulation, environment variable syncing, site previews, and instant production deploys. | Personal: \/mo (1,000 credits); Pro: Starts at \/mo (3,000 credits, unlimited seats) | Free (\/mo): 300 credits/mo hard limit, unlimited deploy previews, custom domains with SSL, 1-day observability retention | ~\ valuation / ~\ ARR (2026) |
+| **[Heroku CLI](https://heroku.com)** | Classic PaaS command-line client for creating apps, scaling dynos, streaming real-time application logs, running one-off admin shells, and managing add-ons. | Eco Dynos: Starts at \/mo (1,000 shared compute hrs); Basic: \/mo; Standard: \/mo+ | No free tier (discontinued in 2022); lowest entry is \/mo Eco Dynos (sleeps after 30 min inactivity) | Salesforce subsidiary (acquired 2010; no standalone revenue disclosed) |
 
 ## Open-Source GitHub Projects
 
