@@ -56,7 +56,7 @@ The broader cloud computing and developer tools ecosystem is massive—with glob
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars_Count (descending).*
+*Sorted by GitHub_Stars_Count (descending).*
 
 - **[frp (Fast Reverse Proxy)](https://github.com/fatedier/frp)** [![GitHub_Stars](https://img.shields.io/github/stars/fatedier/frp?style=social&color=white)](https://github.com/fatedier/frp/stargazers)  
   High-performance open-source reverse proxy for exposing local development servers and webhook endpoints behind NAT/firewalls to the public internet.
