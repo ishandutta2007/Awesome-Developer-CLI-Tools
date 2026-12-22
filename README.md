@@ -148,6 +148,9 @@ The broader cloud computing and developer tools ecosystem is massive—with glob
 - **[Coolify CLI](https://github.com/coollabsio/coolify-cli)** [![GitHub_Stars](https://img.shields.io/github/stars/coollabsio/coolify-cli?style=social&color=white)](https://github.com/coollabsio/coolify-cli/stargazers)  
   Official command-line tool for managing self-hosted Coolify instances, triggering deployments, and controlling open-source Vercel/Heroku/Netlify alternatives from the terminal.
 
+- **[Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** [![GitHub_Stars](https://img.shields.io/github/stars/aaqilmohamedkt/claude-limit-saver?style=social&color=white)](https://github.com/aaqilmohamedkt/claude-limit-saver/stargazers)
+    Zero-dependency Rust CLI that compresses LLM prompts and context locally (log dedupe, JSON compaction and chat summarization) so Claude usage limits last longer. Open-source (MIT), no network or API key.
+
 > **💡 Frameworks for building custom systems**: Combine **Starship + Atuin + zoxide + fzf** (intelligent shell prompt, encrypted history, and instant navigation), **ripgrep + fd + bat + eza** (modern Rust coreutils), **lazygit + git-delta** (visual terminal Git workflow), and **k9s / lazydocker + LocalStack** (local container and cloud emulation) for a complete, 100% open-source Developer CLI environment.
 
 ---
