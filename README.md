@@ -191,3 +191,6 @@ If you found this curated list helpful, please consider:
     <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Developer-CLI-Tools_growth.svg">
   </picture>
 </a>
+
+
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
